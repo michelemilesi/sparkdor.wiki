@@ -18,6 +18,8 @@ Subject to
 
 7\) ![img](http://latex.codecogs.com/gif.latex?s_i%5Er%20w_i%5Er%20%3D%20m_i%5Er%20%5C%2C%20%5Cforall%20i)
 
+8\) ![img](http://latex.codecogs.com/gif.latex?%5Cleft%20%7C%20%5Cfrac%7B%28%20s_i%5El%20-%20s_%7Bi&plus;1%7D%5El%20&plus;%20w_i%5El%20-%20w_%7Bi&plus;1%7D%5El%20&plus;%20v_i%5El%20-%20v_%7Bi&plus;1%7D%5El%29-%20%28%20s_i%5Er%20-%20s_%7Bi&plus;1%7D%5Er%20&plus;%20w_i%5Er%20-%20w_%7Bi&plus;1%7D%5Er%20&plus;%20v_i%5Er%20-v_%7Bi&plus;1%7D%5Er%29%7D%7B2%7D%20%5Cright%20%7C%20/2%20%5Cleq%201%20%5C%2C%20%5Cforall%20i)
+
 8\) ![img](http://latex.codecogs.com/gif.latex?x_0%3D%281%2C1%2C1%2C1%2C0%2C0%2C0%2C0%29)
 
 7\) ![img](http://latex.codecogs.com/gif.latex?x_n%3D%280%2C0%2C0%2C0%2C1%2C1%2C1%2C1%29)
